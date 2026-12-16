@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Student record software illustration">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1410"/><stop offset="1" stop-color="#3a1d12"/></linearGradient></defs>
+  <rect width="640" height="400" fill="url(#g)"/>
+  <rect x="70" y="60" width="500" height="280" rx="14" fill="#0c1713" stroke="#2f4a40" stroke-width="2"/>
+  <rect x="70" y="60" width="130" height="280" rx="14" fill="#13211b"/>
+  <g fill="#2f4a40"><rect x="90" y="90" width="90" height="12" rx="6"/><rect x="90" y="120" width="70" height="12" rx="6"/><rect x="90" y="150" width="80" height="12" rx="6"/></g>
+  <rect x="90" y="90" width="90" height="12" rx="6" fill="#ff7a59"/>
+  <g fill="#1a2b24"><rect x="222" y="86" width="324" height="28" rx="8"/><rect x="222" y="124" width="324" height="28" rx="8"/><rect x="222" y="162" width="324" height="28" rx="8"/></g>
+  <g fill="#9ab0a5"><rect x="236" y="96" width="70" height="8" rx="4"/><rect x="236" y="134" width="90" height="8" rx="4"/><rect x="236" y="172" width="60" height="8" rx="4"/></g>
+  <g fill="#ff7a59"><rect x="480" y="96" width="50" height="8" rx="4"/></g><g fill="#f2c14e"><rect x="480" y="134" width="50" height="8" rx="4"/><rect x="480" y="172" width="50" height="8" rx="4"/></g>
+  <g fill="#e8643f" opacity=".9"><rect x="240" y="270" width="28" height="50" rx="5"/><rect x="284" y="250" width="28" height="70" rx="5"/><rect x="328" y="230" width="28" height="90" rx="5"/><rect x="372" y="258" width="28" height="62" rx="5"/></g>
+  <circle cx="480" cy="270" r="40" fill="none" stroke="#2f4a40" stroke-width="14"/><path d="M480 230a40 40 0 0 1 38 52" fill="none" stroke="#f2c14e" stroke-width="14" stroke-linecap="round"/>
+</svg>
